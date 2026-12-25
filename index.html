@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100e0d">
+  <title>A little secret</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="screen-noise" aria-hidden="true"></div>
+  <main class="app-shell">
+    <div class="monitor">
+      <div class="monitor-topline">
+
+        <span class="status"><i></i> SYSTEM ONLINE</span>
+      </div>
+
+      <section id="password-screen" class="view active" aria-labelledby="login-title">
+        <div class="terminal-mark">▮</div>
+        <p class="eyebrow">PRIVATE ACCESS TERMINAL</p>
+        <h1 id="login-title">A LITTLE SECRET<br><span>IS WAITING FOR YOU</span></h1>
+        <p class="subline">ENTER THE PASSWORD TO CONTINUE</p>
+        <form id="password-form" class="password-form">
+          <label for="password-input">PASSWORD</label>
+          <div class="input-wrap">
+            <span aria-hidden="true">&gt;</span>
+            <input id="password-input" type="password" autocomplete="off" spellcheck="false" placeholder="•••••"
+              maxlength="24">
+          </div>
+          <p id="password-error" class="error" aria-live="polite"></p>
+          <button class="pixel-button" type="submit">UNLOCK <span>↵</span></button>
+        </form>
+        <p class="tiny-note">AUTHORIZED USER ONLY!!!</p>
+      </section>
+
+      <section id="welcome-screen" class="view" aria-labelledby="welcome-title">
+        <div class="ascii-heart">♥</div>
+        <p class="eyebrow">ACCESS GRANTED</p>
+        <h1 id="welcome-title">WELCOME,<br><span>MAHSA</span></h1>
+        <p class="subline">YOU HAVE THREE PAGES OF (VERY IMPORTANT) MESSAGE.</p>
+        <button id="continue-button" class="pixel-button" type="button">PRESS TO CONTINUE <span>▶</span></button>
+
+      </section>
+
+      <section id="story-screen" class="view story-view" aria-label="The secret box">
+        <div class="page-heading">
+          <p class="eyebrow">A SMALL SOUVENIR · PAGE 01</p>
+          <h2>A SECRET <span>BOX</span></h2>
+        </div>
+        <div class="cat-scene" aria-label="">
+          <div class="stars" aria-hidden="true">✦　　 ·　　 ✧　　　 ·　　 ✦</div>
+          <div class="cat-stage">
+            <div class="pixel-cat black-cat" aria-hidden="true">
+              <span class="cat-ear left"></span><span class="cat-ear right"></span>
+              <span class="cat-face"><i class="eye one"></i><i class="eye two"></i><i class="nose"></i></span>
+              <span class="cat-body"></span><span class="cat-tail"></span>
+              <span class="cat-feet"></span>
+            </div>
+            <div class="between-heart" aria-hidden="true">♥</div>
+            <div class="pixel-cat orange-cat" aria-hidden="true">
+              <span class="cat-ear left"></span><span class="cat-ear right"></span>
+              <span class="cat-face"><i class="eye one"></i><i class="eye two"></i><i class="nose"></i></span>
+              <span class="cat-body"></span><span class="cat-tail"></span>
+              <span class="cat-feet"></span>
+            </div>
+          </div>
+          <div class="ground-line"></div>
+          <p class="scene-caption">two little cats. one very big heart.</p>
+        </div>
+        <article class="letter">
+          <p>By the time you read this, I hope we’ll be back together and all my effort will have been worth it. I made
+            this little webpage for that moment.
+
+            These are just small and a bit silly souvenirs—nothing compared to how much you mean to me. Think of it of
+            as a little secret
+            box with silly little things to remind you of me and how much I love you. I picked them up some times before
+            while i was outside in shiraz, thinking about you all
+            night and that it could've been u with me there :) . I had your napkin and pictures with me, as always, just
+            to feel a little closer to you. i kept them until i find the moment to give them to you .
+
+            I wanted to give you these little things so you’d have something to remember me by: the napkin, the pen with
+            that lovely scent that reminds me of your hands is what u gave me , this little silver kitty bracelet and
+            little black kitty is what i give to u ❤️🙂
+
+            I can’t wait to make you another surprise box for your birthday and give it to you with a biiiiig, loooong
+            hug and a kiss 😂❤️
+          </p>
+
+          <p>ps: I saw the black cat bag charm and it eyes reminded me of how i look at you when i see you or look at
+            your pictures so yea the black
+            kitty is me and how happy i be whenever i see you , my beeeautiful kitty , the most beautiful of them all :)
+          </p>
+          <p>i had your souvenirs to remind me that u loved me , now u have mine to remind u that i love you .</p>
+          <p class="punchline">but mine are cuter GIGIGIGIGI. <span>♥</span></p>
+        </article>
+        <div class="page-footer">
+          <span class="page-count">01 / 03</span>
+          <button id="next-button" class="pixel-button" type="button">NEXT PAGE <span>→</span></button>
+        </div>
+      </section>
+
+      <section id="last-screen" class="view story-view last-view" aria-label="A second message">
+        <div class="page-heading">
+          <p class="eyebrow">JUST A LITTLE MORE · PAGE 02</p>
+          <h2>FROM MY <span>HEART</span></h2>
+        </div>
+        <article class="letter second-letter">
+          <p>My Mahsa, my dear love...</p>
+          <p>I'm here to talk to you again,The real reason behind the box is this webpage i made , and all I want from
+            you is to read my words and think
+            deeply about them.</p>
+          <p>This little webpage was made for you, and you alone. It's a place where I can put everything I have in my
+            heart into words, just for you. So please, take your time. I won't pressure you. Go home, get some rest,
+            take a shower, and wait until you find the right moment to read this. You can even read it more than once. I
+            just want you to take your time and really think about everything I'm about to say.</p>
+          <p>My beloved Mahsa, my baby girl...</p>
+          <p>I can't undo what I've done or change the way I treated you before. I know what I did, and I know how much
+            I failed you.</p>
+          <p>You're such a sensitive, sweet little girl on the inside, even though you carry that strong personality on
+            the outside. You showed me the real Mahsa, the little cutie hiding behind that strong exterior. You let me
+            see the softest parts of you. You wanted my attention, my presence, and to feel that you mattered to me. And
+            back then, I failed to give you those things.</p>
+          <p>:)</p>
+          <p>These past few days, I've asked you many times to give me another chance. A chance for us. And I remember
+            saying something really hurtful to you when I was at my lowest mood and bleeding from inside, i said: "Did
+            you even truly love me?"</p>
+          <p>But then I remembered the song you sent me, "High in Low Places," and something clicked in my mind.</p>
+          <p>You had already given me chances. You stayed when I gave you reasons to walk away. You tolerated my
+            ignorance, and the times I failed to appreciate you. And you did it all for me, because you loved me.</p>
+          <p>And sometimes I find myself asking: why did I act the way I did back then? Why did I do all those stupid
+            things when I had someone as precious as you right in front of me?</p>
+          <p>We've gone over these things so many times, and I don't want to bring all my old excuses back to you. There
+            is no excuse that can undo the way I made you feel. All I can say is that I've learned my lesson. I
+            understand now that some beautiful chances in life don't come twice. Sometimes life gives you something
+            truly special, and if you're careless enough not to appreciate it, you might realize what you've lost only
+            when it's too late.</p>
+          <p>And Mahsa, I've felt that realization every single second since I lost you.</p>
+          <p>The pain has been building up inside me, day after day, until there were moments when I genuinely felt like
+            I'd lost a part of my soul. I missed you in ways I can't properly put into words. I missed your beautiful
+            smile, your eyes, and that sweet voice of yours that somehow felt like morphine, easing even the deepest
+            pains inside me. :))</p>
+          <p>I never understood how much those little things meant to me until I no longer had them. And if there's one
+            thing I wish I could go back and change, it's making sure you never had to wonder how much you meant to me.
+          </p>
+          <p>How stupid I was not to understand what I had in front of me.</p>
+          <p>You showed me your real self, trusted me with your softest side, and I failed to hold you close, to make
+            you feel loved, safe, and appreciated. I failed to make you my priority.</p>
+          <p>I scared my little kitty away from me :)</p>
+          <p>But we've talked about these things many times, and I don't want to repeat every conversation we've had.
+            I'm here because there are things I still want you to know.</p>
+          <p>Mahsa, you are my breath, my beautiful story. Somehow, all my songs became about you. So its safe to say
+            you are my only song in life :)
+          </p>
+          <p>Your hair is the sunshine in my days, and your eyes are the stars in my nights. :)</p>
+          <p>I want you to close your eyes for a moment and remember my kisses. :) Remember the feeling of my lips on
+            your hands, on your soft cheeks 🙂, even on your nose. 😅 I still remember kissing your nose because I
+            looked at it and thought it was sooo cuuutee! 😀 And especially your right hand, because I kissed it so many
+            times.</p>
+          <p>Remember those moments when I just stared into your eyes and got lost in them, as if they were wormholes
+            pulling every little piece of my soul into another universe.</p>
+          <p>Remember how I used to smell you. You have the most beautiful scent I've ever known. And I think I've
+            finally understood that it wasn't really the perfume that made it so beautiful. It was you. You were the
+            person who made every scent unforgettable.</p>
+          <p>I don't know exactly what's going on inside your heart right now, and I won't pretend that I do. But I know
+            that what we shared, even if it wasn't as long as we might have wished, was real to me. And I hope that
+            somewhere in your heart, as you read my words, there's still a little place that remembers those moments and
+            the way we felt together.</p>
+          <p>I'll always treasure every moment I had with you close to me, because those moments are some of the
+            happiest memories of my life.</p>
+          <p>I also know that I've made it incredibly difficult for you to trust me again, to feel safe with me, and to
+            show me that beautiful, vulnerable side of yourself again.</p>
+          <p>I don't want us to go back to exactly where we started. I don't want to make promises today and forget them
+            tomorrow , i want us to start a new road and fight everything keeping me away from you .</p>
+          <p>i want to listen to you when tell me about any difficulty that we might face and this time truly act to fix
+            them instead of just promise you to.</p>
+          <p>And I also understand that being with me might still come with some challenges for you, simple things like
+            the places we can go together and the freedom to spend time with each other because of our work place ,
+            without worrying about those limitations.</p>
+          <p>I haven't forgotten about those things, Mahsa. I'm aware of them,but you also know that these are things
+            that can be fixed and I'm working to change that situation too. already taken steps toward making things
+            easier for us even when u wasn't with me :) .You know i've worked so hard and raised all the money i can get
+            my hands on in these days with the situation going on in this forsaken country, so i can pay for the car
+            while still having enough cash to cover my housing when needed, even my room in nahiye i battled all those
+            ass executives in our company to get it so i can be inside of the city and this time be as close as i can
+            for u for times that u need me :) to talk to you freely when i want and as long as i want :) . and honestly,
+            the biggest and main reason behind that decision was you. its a stupid detail to mention these things i know
+            ... I wanted us to
+            have more freedom, to go places together, to make memories, and to enjoy the little things without having to
+            worry so much about how we're going to get there.</p>
+          <p>I know these things might still be a challenge for a little while, but they're temporary and u know and i
+            promise its not like the last time and i am acting on fixing them :) , and I'm doing everything I can to
+            make things better. I don't want you to think that these difficulties will always stand between us. I'm
+            working on them, and I genuinely believe we'll overcome them very soon.</p>
+          <p>And when the time is right in the future soon , when you've had the chance to see my and feel that you can
+            trust me again, I want to take that next step with you. I want to come forward, ask for your hand, and make
+            you part of my future in the most serious and beautiful way possible. </p>
+          <p>i know its a bit rush to mention what i said on top , but wanted to tell you you are serious for me :) ❤️
+            and i want to act serious about you, about us .</p>
+          <p>I don't just want to be someone who gets to see you whenever circumstances allow. I want to be the person
+            who's beside you through the ordinary days, the difficult ones, the happy moments, and everything in
+            between. I want to wake up knowing you're there, take care of you, make you laugh, and be close to you
+            without all these limitations.</p>
+          <p>As the song said ... i want to love you and i do love you , messy or clean , happy or sad and in all ups
+            and downs :)</p>
+          <p>If these dark and difficult days and nights have taught me anything, it's how much I took for granted and
+            how much I should have appreciated you.</p>
+          <p>I want to start this new year with you by my side, but more importantly, I want to become someone who makes
+            you feel loved every single day. Someone who listens, understands, shows up, and never makes you question
+            your place in his life and ignores you.</p>
+          <p>I want to work for us, fight for our relationship, make sacrifices when necessary, and show you through my
+            actions that you're my priority.</p>
+          <p>And I wouldn't regret the effort, the distance, or the difficult days, because life has taught me
+            something: when you truly love something, you should fight for it as hard as you can.</p>
+          <p>But I also understand that love cannot be demanded, and trust cannot be rushed. I don't expect you to
+            forget everything overnight or make a decision just because of this letter.</p>
+          <p>I only want you to read my words and think again from the start and consider my words .</p>
+          <p>I only hope that you'll give me the chance to love you again ...</p>
+          <p>love my precious ginger kitty again :)</p>
+          <p>I choose you, Mahsa over everyone ...</p>
+          <p>Not because I just can't imagine a life without you, or how dark and hollow my days will be without your
+            presence, but because after everything, I believe that what we could build together is something beautiful
+            and my love to you is the witness to that .</p>
+          <p>I love you, my little kitty 🙂 will always love you ❤️❤️❤️.</p>
+          <p>wish i could kiss you right now :) </p>
+          <p>everywhere , from your head , nose , cheeks , lips ... hell wish i could even kiss your eyes and i don't
+            know how to do that 😅</p>
+          <p>Your KittyCat ❤️</p>
+        </article>
+        <div class="page-footer">
+          <span class="page-count">02 / 03</span>
+          <div class="page-actions">
+            <button id="back-button" class="pixel-button secondary" type="button">BACK TO THE CATS
+              <span>♥</span></button>
+            <button id="third-next-button" class="pixel-button" type="button">NEXT PAGE <span>→</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section id="third-screen" class="view story-view third-view" aria-label="More memories waiting for us">
+        <div class="page-heading">
+          <p class="eyebrow">MORE MEMORIES TO MAKE · PAGE 03</p>
+          <h2>STILL SO MUCH <span>TO SHARE</span></h2>
+        </div>
+        <figure class="couple-picture">
+          <img src="./mahsa-pixel-couple.webp" alt="A pixel-art portrait of a couple surrounded by little hearts">
+        </figure>
+
+        <div class="music-player" aria-label="A song for this page">
+          <p class="music-label">A LITTLE SONG FOR YOU <span>♫</span></p>
+          <audio id="page-three-music" controls preload="metadata">
+            <source src="./music.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+          </audio>
+          <p class="music-note">Press play whenever you're ready. ♥</p>
+        </div>
+        <article class="letter third-letter">
+          <p>I dont want you to say anything now if you need to think about everything that i said then take your time.
+          </p>
+          <p>There are lots of songs we haven't listened to together, lots of movies we haven't watched, and lots of
+            trips we haven't taken yet. :) . i want to take my time and figure everything about you , from the size of
+            your shoes to the size of your fingers :) </p>
+          <p>And I've already missed one of the most important days of the year: the day the most beautiful, adorable,
+            cute, and attractive girl in the world was born... your birthday. I'm already counting the days until the
+            next one. :)❤️</p>
+        </article>
+        <div class="page-footer">
+          <span class="page-count">03 / 03</span>
+          <button id="third-back-button" class="pixel-button secondary" type="button">BACK TO PAGE 02
+            <span>♥</span></button>
+        </div>
+      </section>
+
+      <div class="monitor-bottom"><span>These codes were written by keys pressed with lotta feelings :)</span></div>
+    </div>
+
+  </main>
+  <script src="./main.js" defer></script>
+</body>
+
+</html>
